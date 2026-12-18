@@ -1,0 +1,12 @@
+# Voice Modular Improvement Plan
+
+[简体中文](README.zh.md)
+
+Use Qwen3-ASR for local voice input and refine dictated drafts from one plugin card.
+Dictation refine is on by default; Qwen3-ASR stays off until you choose and prepare a model.
+
+Automatic refinement currently works only with Qwen, because only Qwen calls the optional text hook
+at transcription time.
+You can refine drafts manually from any input source.
+
+[Setup and maintenance](docs/README.md)

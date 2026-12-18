@@ -1,0 +1,102 @@
+{
+  "name": "@miorin/dsh-atlas-voice",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Qwen3-ASR local voice input and dictated draft refinement; automatic refinement currently works with Qwen only.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-bundle",
+    "aggregate",
+    "voice"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "aggregate.yml",
+    "client.js",
+    "index.js",
+    "cordis.patch.yml",
+    "LICENSE",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "AGENTS.md",
+    "AGENTS.local.md",
+    "DESIGN.md",
+    "CHANGELOG.md",
+    "docs/README.md",
+    "docs/DETAIL.*.md"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.3.1-0",
+    "node": "^22.18.0 || >=24.11.0"
+  },
+  "scripts": {
+    "build:tools": "tsc -p tsconfig.tools.json",
+    "build": "dsh-aggregate generate . && npm run build:tools && node scripts/build.mjs",
+    "prepare": "npm run build 1>&2",
+    "typecheck": "tsc -p tsconfig.json",
+    "test:unit": "node --test",
+    "test": "npm run build && npm run check",
+    "check": "dsh-aggregate check . && npm run build:tools && npm run test:unit && npm run typecheck && node scripts/build.mjs --check && node scripts/sync-types.mjs --check",
+    "prepublishOnly": "dsh-aggregate verify-release . && npm run build"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.3.0-rc.4",
+    "@miorin/dsh-aggregate": "0.1.1",
+    "@types/node": "22.20.5",
+    "esbuild": "0.28.2",
+    "typescript": "5.7.3"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miorin-chan/dsh-atlas-voice.git"
+  },
+  "homepage": "https://github.com/miorin-chan/dsh-atlas-voice#readme",
+  "bugs": {
+    "url": "https://github.com/miorin-chan/dsh-atlas-voice/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    },
+    "aggregate": {
+      "version": 1,
+      "runtimeRowId": "dsh-atlas-voice",
+      "plugins": [
+        "@miorin/dsh-qwen3-asr",
+        "@miorin/dsh-dictation-refine"
+      ],
+      "defaults": {
+        "@miorin/dsh-qwen3-asr": false,
+        "@miorin/dsh-dictation-refine": true
+      }
+    }
+  },
+  "dependencies": {
+    "@miorin/dsh-qwen3-asr": "link:../dsh-qwen3-asr",
+    "@miorin/dsh-dictation-refine": "link:../dsh-dictation-refine"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plano de melhoria modular de voz",
+    "description": "Entrada de voz local com Qwen3-ASR e refinamento de ditado em um cartão; o refinamento automático funciona atualmente apenas com o Qwen.",
+    "detail": "docs/DETAIL.pt.md"
+  }
+}

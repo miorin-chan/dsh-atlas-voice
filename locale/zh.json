@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "语音模块化改良计划",
+    "description": "用千问3-ASR 转写语音并整理口述草稿；自动精简目前只配合千问模型。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

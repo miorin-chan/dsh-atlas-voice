@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="voice-atlas-body" x1="5" y1="4" x2="25" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FA4F6"/>
+      <stop offset="1" stop-color="#4E56D4"/>
+    </linearGradient>
+    <linearGradient id="voice-atlas-compass" x1="33" y1="19.5" x2="20.5" y2="33.5" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FD3FF"/>
+      <stop offset="1" stop-color="#4B62E1"/>
+    </linearGradient>
+    <mask id="voice-atlas-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="white"/>
+      <circle cx="26.5" cy="26.5" r="9.25" fill="black"/>
+    </mask>
+  </defs>
+  <g mask="url(#voice-atlas-cut)">
+    <rect x="10" y="3.75" width="11" height="17" rx="5.5" fill="url(#voice-atlas-body)" fill-opacity=".16" stroke="url(#voice-atlas-body)" stroke-width="2.25"/>
+    <path d="M7.75 16.25a7.75 7.75 0 0 0 15.5 0" stroke="#6E7BE8" stroke-width="2.25" stroke-linecap="round"/>
+    <path d="M15.5 24v5.25" stroke="#6E7BE8" stroke-width="2.25" stroke-linecap="round"/>
+    <path d="M11.25 29.25h8.5" stroke="#6E7BE8" stroke-width="2.25" stroke-linecap="round"/>
+  </g>
+  <circle cx="26.5" cy="26.5" r="7.5" fill="url(#voice-atlas-compass)"/>
+  <circle cx="26.5" cy="26.5" r="5.6" stroke="#FFFFFF" stroke-opacity="0.22"/>
+  <g transform="rotate(45 26.5 26.5)">
+    <path d="M26.5 20.9l1.75 4.2-1.75 1.4-1.75-1.4Z" fill="#FFFFFF"/>
+    <path d="M26.5 32.1l1.75-4.2-1.75-1.4-1.75 1.4Z" fill="#FFFFFF" fill-opacity="0.45"/>
+  </g>
+  <circle cx="26.5" cy="26.5" r="1.1" fill="#FFFFFF"/>
+</svg>

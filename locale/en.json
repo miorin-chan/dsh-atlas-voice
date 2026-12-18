@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice Modular Improvement Plan",
+    "description": "Qwen3-ASR local voice input and dictated draft refinement; automatic refinement currently works with Qwen only.",
+    "detail": "docs/DETAIL.en.md"
+  }
+}
