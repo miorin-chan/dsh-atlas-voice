@@ -1,7 +1,7 @@
 # Any voice input or dictation refinement feature belongs in this aggregate.
 # Add its package, pin its version after publication, and run `npm run build` and `npm run check`.
 name: '@miorin/dsh-atlas-voice'
-version: 0.1.0
+version: 0.1.1
 private: false
 description: 'Qwen3-ASR local voice input and dictated draft refinement; automatic refinement currently works with Qwen only.'
 license: MIT
@@ -16,7 +16,7 @@ engines:
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-qwen3-asr'
-    spec: 0.1.0
+    spec: 0.1.1
     enabled: false
   - name: '@miorin/dsh-dictation-refine'
     spec: 0.1.0

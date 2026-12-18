@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-12-18
+
+- Pin Qwen3-ASR to 0.1.1 for local CPU transcription on Windows, Linux and Intel Macs.
+  Apple Silicon continues to use MLX by default.
+- Keep Dictation refine at 0.1.0 and preserve both plugin rows and their default settings.
+- Clarify the setup order. Enable the built-in Voice input first, then Qwen3-ASR, then prepare a model.
+
 ## 0.1.0 — 2026-12-18
 
 - Group Qwen3-ASR voice input (off by default) and Dictation refine (on by default) in one plugin card.

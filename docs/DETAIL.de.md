@@ -1,5 +1,6 @@
 Qwen3-ASR für lokale Spracheingabe und Diktat-Verfeinerung in einer Karte.
-Die Diktat-Verfeinerung ist standardmäßig aktiv; Qwen3-ASR bleibt aus, bis du ein Modell auswählst und vorbereitest.
+Standardmäßig ist die Diktat-Verfeinerung aktiviert und Qwen3-ASR deaktiviert.
+Aktiviere zuerst die integrierte Spracheingabe, dann Qwen3-ASR und bereite ein Modell vor.
 
 Die automatische Verfeinerung funktioniert derzeit nur mit Qwen.
 Entwürfe aus jeder Quelle kannst du manuell verfeinern.

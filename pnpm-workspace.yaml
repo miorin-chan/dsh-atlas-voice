@@ -3,4 +3,4 @@ allowBuilds:
   "esbuild@0.28.2": false
 minimumReleaseAgeExclude:
   - '@miorin/dsh-dictation-refine@0.1.0'
-  - '@miorin/dsh-qwen3-asr@0.1.0'
+  - '@miorin/dsh-qwen3-asr@0.1.1'

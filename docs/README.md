@@ -6,16 +6,20 @@
 
 ## 使用
 
-- [语音输入（Qwen3-ASR）](../../dsh-qwen3-asr/README.zh.md)。
-  在「插件」中开启内置「语音输入」和千问行，然后在千问详情页选择并准备好模型，再设为当前语音输入引擎。
+- [语音输入（Qwen3-ASR）](https://github.com/miorin-chan/dsh-qwen3-asr/blob/v0.1.1/README.zh.md)。
+  在「插件」中先开启内置「语音输入」，再开启千问行。
+  在千问详情页选择并准备好模型，再设为当前语音输入引擎。
   千问行默认关闭。
-- [口述整理](../../dsh-dictation-refine/README.zh.md)。
+- [口述整理](https://github.com/miorin-chan/dsh-dictation-refine/blob/31999cf5d39802fe50d1a6bfa6737ffd3e7b1a69/README.zh.md)。
   输入框旁可整理与术语相关的草稿写法，并管理全局和工作区术语表。
   自动精简目前只与千问配合可用；其他引擎、键入和粘贴的草稿可以手动整理。
 
 ## 兼容条件
 
 需要 DeepSeek Harness `0.3.0-rc.4` 或更新版本（同一 `0.3.0` 版本线）。
+聚合包 `0.1.1` 包含千问 `0.1.1` 和口述整理 `0.1.0`。
+千问在 Windows、Linux 和 Intel Mac 上使用 CPU，在 Apple 芯片 Mac 上默认使用 MLX。
+支持的架构与系统依赖见[千问平台说明](https://github.com/miorin-chan/dsh-qwen3-asr/blob/v0.1.1/README.zh.md)。
 
 ## 安装
 
@@ -40,6 +44,15 @@
 迁移已有 profile 时，先记录开关状态，移除独立成员，再安装本聚合包并核对各行。
 
 ## 验证记录
+
+### 0.1.1
+
+2026-12-18 在 DSH `0.3.0-rc.4` 的一次性 Web 环境中确认了默认开关。
+启用内置「语音输入」后，千问和口述整理均可单独启停。
+停用整卡会卸载两个成员，重新启用后恢复原有开关。
+在桌面运行时另用固定转写文本验证了自动精简、偏好恢复和词表隔离。
+
+### 0.1.0
 
 2026-12-18 在 DSH `0.3.0-rc.4` 中完成两个成员的构建与测试，
 并通过 `node tools/dsh-plugin-canary/cli.mts dsh-atlas-voice --prebuilt --plugins-page` 的一次性 Web profile 检查：

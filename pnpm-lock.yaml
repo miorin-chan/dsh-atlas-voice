@@ -12,8 +12,8 @@ importers:
         specifier: 0.1.0
         version: 0.1.0
       '@miorin/dsh-qwen3-asr':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.1
+        version: 0.1.1
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.1
@@ -221,8 +221,8 @@ packages:
     resolution: {integrity: sha512-rWbv8G1zUV1wiGJGD1GEKc1cviwohrt54oBfGdQHIWGjhk7lUxY5IPorEF3B62aRR6Xg8L1BimY8kAZqVCuFRw==}
     engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
 
-  '@miorin/dsh-qwen3-asr@0.1.0':
-    resolution: {integrity: sha512-dUaCxa999GkLw9VwZU+kbzyObwLNAXHxS5dh16Mr0GjjZuHQdRwRz8w2XTYi+s51pW9Bz2kz9LZYaRWerNE9ig==}
+  '@miorin/dsh-qwen3-asr@0.1.1':
+    resolution: {integrity: sha512-EiaF5cUgw+/ejwO703RimMLDEbPp1VOwrs+70amP5QAKBz23FVOQ9zGV9uiLH0Rv8PFIAUJsqD1dcznKWY6qNw==}
     engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
 
   '@standard-schema/spec@1.1.0':
@@ -339,7 +339,7 @@ snapshots:
 
   '@miorin/dsh-dictation-refine@0.1.0': {}
 
-  '@miorin/dsh-qwen3-asr@0.1.0': {}
+  '@miorin/dsh-qwen3-asr@0.1.1': {}
 
   '@standard-schema/spec@1.1.0': {}
 
