@@ -96,7 +96,7 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-qwen3-asr": "link:../dsh-qwen3-asr",
-    "@miorin/dsh-dictation-refine": "link:../dsh-dictation-refine"
+    "@miorin/dsh-qwen3-asr": "0.1.0",
+    "@miorin/dsh-dictation-refine": "0.1.0"
   }
 }

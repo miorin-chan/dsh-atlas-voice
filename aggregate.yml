@@ -16,8 +16,8 @@ engines:
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-qwen3-asr'
-    spec: link:../dsh-qwen3-asr
+    spec: 0.1.0
     enabled: false
   - name: '@miorin/dsh-dictation-refine'
-    spec: link:../dsh-dictation-refine
+    spec: 0.1.0
     enabled: true

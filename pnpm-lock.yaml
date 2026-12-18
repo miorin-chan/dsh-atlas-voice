@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-dictation-refine':
-        specifier: link:../dsh-dictation-refine
-        version: link:../dsh-dictation-refine
+        specifier: 0.1.0
+        version: 0.1.0
       '@miorin/dsh-qwen3-asr':
-        specifier: link:../dsh-qwen3-asr
-        version: link:../dsh-qwen3-asr
+        specifier: 0.1.0
+        version: 0.1.0
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.1
@@ -217,6 +217,14 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
+  '@miorin/dsh-dictation-refine@0.1.0':
+    resolution: {integrity: sha512-rWbv8G1zUV1wiGJGD1GEKc1cviwohrt54oBfGdQHIWGjhk7lUxY5IPorEF3B62aRR6Xg8L1BimY8kAZqVCuFRw==}
+    engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
+
+  '@miorin/dsh-qwen3-asr@0.1.0':
+    resolution: {integrity: sha512-dUaCxa999GkLw9VwZU+kbzyObwLNAXHxS5dh16Mr0GjjZuHQdRwRz8w2XTYi+s51pW9Bz2kz9LZYaRWerNE9ig==}
+    engines: {dsh: '>=0.3.0-rc.4 <0.3.1-0'}
+
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -328,6 +336,10 @@ snapshots:
     optional: true
 
   '@miorin/dsh-aggregate@0.1.1': {}
+
+  '@miorin/dsh-dictation-refine@0.1.0': {}
+
+  '@miorin/dsh-qwen3-asr@0.1.0': {}
 
   '@standard-schema/spec@1.1.0': {}
 
