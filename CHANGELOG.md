@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 — 2026-12-19
+
+- Pin `@miorin/dsh-qwen3-asr` to `0.1.2` (shared verified model files in `DSH_HOME`, removal path guidance,
+  and cancellable text refinement) and `@miorin/dsh-dictation-refine` to `0.1.1` (on-device Apple
+  and explicit DSH model refinement, five independent rules, and consent gating).
+
 ## 0.1.1 — 2026-12-18
 
 - Pin Qwen3-ASR to 0.1.1 for local CPU transcription on Windows, Linux and Intel Macs.
