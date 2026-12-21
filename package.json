@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "license": "MIT",
   "type": "module",
-  "description": "Qwen3-ASR local voice input and dictated draft refinement; automatic refinement currently works with Qwen only.",
+  "description": "Choose local transcription, dictation refinement and draft glossary checks independently.",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -87,16 +87,19 @@
       "runtimeRowId": "dsh-atlas-voice",
       "plugins": [
         "@miorin/dsh-qwen3-asr",
-        "@miorin/dsh-dictation-refine"
+        "@miorin/dsh-dictation-refine",
+        "@miorin/dsh-draft-glossary"
       ],
       "defaults": {
         "@miorin/dsh-qwen3-asr": false,
-        "@miorin/dsh-dictation-refine": true
+        "@miorin/dsh-dictation-refine": true,
+        "@miorin/dsh-draft-glossary": false
       }
     }
   },
   "dependencies": {
-    "@miorin/dsh-qwen3-asr": "0.1.2",
-    "@miorin/dsh-dictation-refine": "0.1.1"
+    "@miorin/dsh-qwen3-asr": "link:../dsh-qwen3-asr",
+    "@miorin/dsh-dictation-refine": "link:../dsh-dictation-refine",
+    "@miorin/dsh-draft-glossary": "link:../dsh-draft-glossary"
   }
 }

@@ -6,10 +6,12 @@ const runtime = createAggregateClient({
   members: [
     "@miorin/dsh-qwen3-asr",
     "@miorin/dsh-dictation-refine",
+    "@miorin/dsh-draft-glossary",
   ],
   defaults: {
     "@miorin/dsh-qwen3-asr": false,
     "@miorin/dsh-dictation-refine": true,
+    "@miorin/dsh-draft-glossary": false,
   },
 })
 

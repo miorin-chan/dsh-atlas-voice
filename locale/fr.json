@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire de la voix",
-    "description": "Saisie vocale locale avec Qwen3-ASR et affinage des dictées sur une carte ; l’affinage automatique fonctionne actuellement uniquement avec Qwen.",
+    "description": "Activez séparément la transcription locale, la révision de la dictée et le glossaire.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

@@ -12,6 +12,10 @@
     - id: dsh-dictation-refine
       name: '@miorin/dsh-dictation-refine'
       config: {}
+    # @miorin/dsh-draft-glossary
+    - id: dsh-draft-glossary
+      name: '@miorin/dsh-draft-glossary'
+      disabled: true
     # @miorin/dsh-atlas-voice (aggregate runtime)
     - id: dsh-atlas-voice
       name: "@miorin/dsh-atlas-voice"

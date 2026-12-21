@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Sprache",
-    "description": "Lokale Spracheingabe mit Qwen3-ASR und Diktat-Verfeinerung in einer Karte; die automatische Verfeinerung funktioniert derzeit nur mit Qwen.",
+    "description": "Lokale Spracherkennung, Diktatüberarbeitung und Begriffsprüfung einzeln aktivieren.",
     "detail": "docs/DETAIL.de.md"
   }
 }

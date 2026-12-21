@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFile } from 'node:fs/promises'
+import { realpathSync } from 'node:fs'
+import { fileURLToPath } from 'node:url'
 import { test } from 'node:test'
 import vm from 'node:vm'
 
@@ -39,19 +41,33 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   assert.deepEqual(manifest.dsh.aggregate.plugins, [
     '@miorin/dsh-qwen3-asr',
     '@miorin/dsh-dictation-refine',
+    '@miorin/dsh-draft-glossary',
   ])
   assert.deepEqual(manifest.dsh.aggregate.defaults, {
     '@miorin/dsh-qwen3-asr': false,
     '@miorin/dsh-dictation-refine': true,
+    '@miorin/dsh-draft-glossary': false,
   })
 
   const rows = parseInsertRows(await read(manifest.dsh.bundle.patch))
-  assert.ok(rows.length >= manifest.dsh.aggregate.plugins.length + 1)
+  assert.deepEqual(rows.map(row => row.id), ['qwen3-asr-1.7b', 'dsh-dictation-refine', 'dsh-draft-glossary', 'dsh-atlas-voice'])
   assert.equal(new Set(rows.map(row => row.id)).size, rows.length)
   assert.deepEqual(rows.at(-1), { id: 'dsh-atlas-voice', name: '@miorin/dsh-atlas-voice' })
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)
   assert.deepEqual(deduped, manifest.dsh.aggregate.plugins)
+})
+
+test('local member links resolve to the sibling builds, including their Web clients', async () => {
+  const { dependencies } = JSON.parse(await read('package.json'))
+  for (const [name, spec] of Object.entries<string>(dependencies)) {
+    if (!spec.startsWith('link:')) continue
+    const dir = new URL(`${spec.slice(5)}/`, root)
+    for (const entry of ['', '/client']) {
+      const target = new URL(entry ? 'client.js' : 'index.js', dir)
+      assert.equal(fileURLToPath(import.meta.resolve(name + entry)), realpathSync(target))
+    }
+  }
 })
 
 test('loads built index.js and client.js via ModuleLoader envelope', async () => {

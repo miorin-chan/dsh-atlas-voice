@@ -1,8 +1,8 @@
-Qwen3-ASR für lokale Spracheingabe und Diktat-Verfeinerung in einer Karte.
-Standardmäßig ist die Diktat-Verfeinerung aktiviert und Qwen3-ASR deaktiviert.
-Aktiviere zuerst die integrierte Spracheingabe, dann Qwen3-ASR und bereite ein Modell vor.
+Nur „Diktat überarbeiten“ ist standardmäßig aktiv.
+Mit jedem Spracherkennungsdienst kannst du Diktate vom gewählten Modell manuell oder automatisch überarbeiten lassen.
 
-Die automatische Verfeinerung funktioniert derzeit nur mit Qwen.
-Entwürfe aus jeder Quelle kannst du manuell verfeinern.
+„Begriffe im Entwurf“ prüft getippten, eingefügten und diktierten Text lokal, auch ohne Mikrofon.
+
+Aktiviere für Qwen3-ASR zuerst die integrierte Spracheingabe, dann Qwen3-ASR und bereite ein Modell vor.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-voice/blob/main/docs/README.md)

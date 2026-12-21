@@ -2,13 +2,20 @@
 
 [简体中文](README.zh.md)
 
-Use Qwen3-ASR for local voice input and refine dictated drafts from one plugin card.
-Dictation refine is on by default. Qwen3-ASR is off by default.
-For transcription, enable the built-in **Voice input** first, then enable **Qwen3-ASR** on this card.
-Open Qwen3-ASR to prepare a model and select it for voice input.
+Choose three plugins independently on one card.
+Only **Dictation refinement** starts enabled.
 
-Automatic refinement currently works only with Qwen, because only Qwen calls the optional text hook
-at transcription time.
-You can refine drafts manually from any input source.
+- **Voice input (Qwen3-ASR)** transcribes locally.
+  Enable the built-in **Voice input** first, then enable Qwen3-ASR and prepare a model.
+- **Dictation refinement** works with any speech engine.
+  Choose a model for manual or automatic refinement.
+  Decide separately whether to include custom terms.
+- **Draft glossary** checks typed, pasted and dictated text locally.
+  You decide which suggestions to apply.
+  No microphone is needed.
+
+If you use **Plugins → Modules** or **Settings → Atlas**, choose the independent plugins there.
+Enabling this aggregate alongside them would duplicate plugin rows.
+This three-member checkout uses local sibling builds and has not been released.
 
 [Setup and maintenance](docs/README.md)

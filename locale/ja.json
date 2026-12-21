@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "音声のモジュール型改善計画",
-    "description": "Qwen3-ASR によるローカル音声入力と口述の整理を 1 枚のカードにまとめます。自動整理は現在 Qwen のみに対応します。",
+    "description": "ローカル音声認識、口述の推敲、下書きの用語チェックを個別に選べます。",
     "detail": "docs/DETAIL.ja.md"
   }
 }

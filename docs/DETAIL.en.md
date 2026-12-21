@@ -1,8 +1,8 @@
-Use Qwen3-ASR for local voice input and refine dictated drafts on one card.
-Dictation refine is on by default. Qwen3-ASR is off by default.
-Enable the built-in Voice input first, then enable Qwen3-ASR and prepare a model.
+Only Dictation refinement starts enabled.
+Choose a model to refine dictation on demand or automatically with any speech engine.
 
-Automatic refinement currently works only with Qwen.
-Manual refinement works on drafts from any source.
+Draft glossary checks typed, pasted and dictated text locally, even without a microphone.
+
+For Qwen3-ASR, enable the built-in Voice input first, then enable Qwen3-ASR and prepare a model.
 
 [Full documentation](https://github.com/miorin-chan/dsh-atlas-voice/blob/main/docs/README.md)

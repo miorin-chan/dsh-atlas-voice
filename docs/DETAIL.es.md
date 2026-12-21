@@ -1,8 +1,8 @@
-Entrada de voz local con Qwen3-ASR y refinamiento de dictado en una tarjeta.
-Por defecto, el refinamiento de dictado está activado y Qwen3-ASR está desactivado.
-Activa primero la entrada de voz integrada, luego activa Qwen3-ASR y prepara un modelo.
+Solo «Revisión del dictado» está activa por defecto.
+Elige un modelo para revisar el dictado a mano o automáticamente con cualquier motor de voz.
 
-El refinamiento automático funciona por ahora solo con Qwen.
-Puedes refinar manualmente borradores de cualquier origen.
+«Glosario de borradores» verifica en el dispositivo el texto escrito, pegado o dictado, incluso sin micrófono.
+
+Para usar Qwen3-ASR, activa primero la entrada de voz integrada, luego activa Qwen3-ASR y prepara un modelo.
 
 [Documentación completa](https://github.com/miorin-chan/dsh-atlas-voice/blob/main/docs/README.md)
